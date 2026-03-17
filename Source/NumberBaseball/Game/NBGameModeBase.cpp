@@ -218,6 +218,7 @@ void ANBGameModeBase::NextTurn()
 //로그아웃한 PlayerController를 제외하고, 나머지 모든 PlayerController를 받아 게임을 플레이하는 TArray에 넣는다.
 void ANBGameModeBase::GameStart()
 {
+	NowTurnGameControllerIndex=0;
 	GamePlayingControllers.Empty();
 	for (TActorIterator<ANBPlayerController> It(GetWorld()); It; ++It)
 	{
